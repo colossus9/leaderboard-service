@@ -1136,3 +1136,25 @@ public async Task<T> GetOrSetAsync<T>(
 
 **Last Updated**: November 16, 2025  
 **Status**: Repository initialized - .NET 8 project structure coming soon
+
+---
+
+## Self-Update Instructions for This File
+
+**Purpose**: This section enables GitHub Copilot to maintain and improve this instruction file over time.
+
+### When to Update This File
+
+Update this file when:
+- **New patterns discovered**: Common SignalR/Redis bugs, anti-patterns, or best practices emerge
+- **Bugs or issues resolved**: Document fixes for real-time leaderboard issues
+- **Features added**: New leaderboard types, ranking algorithms, or real-time features
+- **Technology updates**: .NET 8 updates, SignalR updates, Redis client updates
+
+### Central Documentation References
+
+Defer to these single sources of truth:
+- **Technology Stack**: [init/docs/TECH-STACK.md](https://github.com/dusty-plate/init/blob/main/docs/TECH-STACK.md)
+- **Cost Analysis**: [init/docs/COST-BREAKDOWN.md](https://github.com/dusty-plate/init/blob/main/docs/COST-BREAKDOWN.md)
+
+**Last Self-Update**: 2025-11-16 by GitHub Copilot
